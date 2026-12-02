@@ -4,14 +4,22 @@
 }
 
 .publistArea {
-  list-style-type: decimal;
-  padding-top: 0;
   font-size: 18px;
   font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 }
 
 .lead em {
   font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+}
+
+p.lead:has(+ ul.affil) {
+  margin-bottom: 0;
+}
+
+ul.affil {
+  list-style: none;
+  margin-top: 0;
+  padding-left: 2.5em;
 }
 
 .Photo {
